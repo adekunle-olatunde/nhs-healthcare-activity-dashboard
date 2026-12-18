@@ -6,7 +6,7 @@ demographics and specialty performance.
 
 ## Screenshots
 
-![Executive Overview](screenshots/01-executive-overview.png.png)
+![Executive Overview](screenshots/01-executive-overview.png.)
 ![Healthcare Demographics and Activity](screenshots/02-healthcare-demographics.png)
 ![Specialty Performance](screenshots/03-specialty-performance.png)
 
