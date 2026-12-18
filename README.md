@@ -8,7 +8,7 @@ demographics and specialty performance.
 
 ![Executive Overview](screenshots/01-executive-overview.png)
 ![Healthcare Demographics and Activity](screenshots/02-healthcare-demographics.png)
-![Specialty Performance](screenshots/03-specialty-performance.png)
+!(screenshots/03-specialty-performance.png)
 
 ## Key findings (Financial Year 2025/26)
 
